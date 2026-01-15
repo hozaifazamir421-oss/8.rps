@@ -1,0 +1,58 @@
+body{
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    font-size: 3rem;
+    color: rgba(0, 0, 0, 0.783);
+}
+h3{
+    margin-bottom: 0px;
+    color: rgba(50, 80, 80, 0.655);
+    
+}
+#buttons{
+    margin-bottom: 30px;
+    background-color: rgba(88, 250, 44, 0.938);
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.598);
+}
+#buttons button{
+    font-size: 3.2rem;
+    background-color: hsl(199, 100%, 75%);
+    border-radius: 50%;
+    margin: 0 10px;
+    min-width: 100px;
+    cursor: pointer;
+    transition: background-color .25s ease;
+    box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.233);
+
+}
+#buttons button:hover{
+    background-color:hsl(198, 100%, 60%); 
+}
+#displayComputer, #displayPlayer{
+    font-size: 1.5rem;
+}
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+#resultDisplay{
+    font-size: 3rem;
+    margin: 30px 0;
+    animation: fadeIn 0.25s ease;
+   
+}
+.greentxt{
+    color:rgb(123, 255, 47)
+}
+.redtxt{
+    color:rgb(255, 55, 0)
+}
